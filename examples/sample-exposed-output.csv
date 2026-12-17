@@ -1,0 +1,13 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,mail-collection-1,full_headers_preserved,Full headers not preserved,Forwarded or printed mail destroys routing evidence.,Preserve original EML or MSG with complete headers.,47.7,D,UNGUARDED
+critical,mail-collection-2,auth_results_captured,Authentication results not captured,"SPF, DKIM and DMARC verdicts prove spoofing or its absence.",Capture Authentication-Results at collection time.,47.7,D,UNGUARDED
+critical,mail-collection-3,full_headers_preserved,Full headers not preserved,Forwarded or printed mail destroys routing evidence.,Preserve original EML or MSG with complete headers.,47.7,D,UNGUARDED
+high,mail-collection-1,attachments_hashed,Attachments not hashed,Unhashed attachments cannot be matched to later findings.,Hash attachments at collection and verify before analysis.,47.7,D,UNGUARDED
+high,mail-collection-1,received_chain_analysed,Received chain not analysed,Forged hops hide in an unread Received chain.,"Parse every hop for time, IP and inconsistency.",47.7,D,UNGUARDED
+high,mail-collection-2,message_id_traced,Message-ID not traced,Message-ID links copies across mailboxes and logs.,Trace Message-ID through gateway and mailbox logs.,47.7,D,UNGUARDED
+high,mail-collection-3,attachments_hashed,Attachments not hashed,Unhashed attachments cannot be matched to later findings.,Hash attachments at collection and verify before analysis.,47.7,D,UNGUARDED
+high,mail-collection-3,received_chain_analysed,Received chain not analysed,Forged hops hide in an unread Received chain.,"Parse every hop for time, IP and inconsistency.",47.7,D,UNGUARDED
+medium,mail-collection-1,mailbox_export_method_recorded,Export method not recorded,Unrecorded exports cannot be defended as complete.,"Record tool, query and custodian for every export.",47.7,D,UNGUARDED
+medium,mail-collection-2,timezone_basis_documented,Timezone basis not documented,Header times misread by hours break the timeline.,Document UTC basis and each hop offset.,47.7,D,UNGUARDED
+medium,mail-collection-3,mailbox_export_method_recorded,Export method not recorded,Unrecorded exports cannot be defended as complete.,"Record tool, query and custodian for every export.",47.7,D,UNGUARDED
+low,mail-collection-2,analyst_notes_signed,Analyst notes not signed,Unsigned notes weaken the examination record.,Sign and date contemporaneous analyst notes.,47.7,D,UNGUARDED

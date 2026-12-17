@@ -1,0 +1,86 @@
+Email Forensics Header Integrity Checker
+========================================
+Organization: Example Organization
+Score: 0.0/100  Grade: F  Verdict: CRITICAL
+Items assessed: 3  Findings: 24
+
+Item scores:
+  - mail-collection-1: 0.0/100 (critical)
+  - mail-collection-2: 0.0/100 (high)
+  - mail-collection-3: 0.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] mail-collection-1: Authentication results not captured
+  SPF, DKIM and DMARC verdicts prove spoofing or its absence.
+  Fix: Capture Authentication-Results at collection time.
+[CRITICAL] mail-collection-1: Full headers not preserved
+  Forwarded or printed mail destroys routing evidence.
+  Fix: Preserve original EML or MSG with complete headers.
+[CRITICAL] mail-collection-2: Authentication results not captured
+  SPF, DKIM and DMARC verdicts prove spoofing or its absence.
+  Fix: Capture Authentication-Results at collection time.
+[CRITICAL] mail-collection-2: Full headers not preserved
+  Forwarded or printed mail destroys routing evidence.
+  Fix: Preserve original EML or MSG with complete headers.
+[CRITICAL] mail-collection-3: Authentication results not captured
+  SPF, DKIM and DMARC verdicts prove spoofing or its absence.
+  Fix: Capture Authentication-Results at collection time.
+[CRITICAL] mail-collection-3: Full headers not preserved
+  Forwarded or printed mail destroys routing evidence.
+  Fix: Preserve original EML or MSG with complete headers.
+[HIGH] mail-collection-1: Attachments not hashed
+  Unhashed attachments cannot be matched to later findings.
+  Fix: Hash attachments at collection and verify before analysis.
+[HIGH] mail-collection-1: Message-ID not traced
+  Message-ID links copies across mailboxes and logs.
+  Fix: Trace Message-ID through gateway and mailbox logs.
+[HIGH] mail-collection-1: Received chain not analysed
+  Forged hops hide in an unread Received chain.
+  Fix: Parse every hop for time, IP and inconsistency.
+[HIGH] mail-collection-2: Attachments not hashed
+  Unhashed attachments cannot be matched to later findings.
+  Fix: Hash attachments at collection and verify before analysis.
+[HIGH] mail-collection-2: Message-ID not traced
+  Message-ID links copies across mailboxes and logs.
+  Fix: Trace Message-ID through gateway and mailbox logs.
+[HIGH] mail-collection-2: Received chain not analysed
+  Forged hops hide in an unread Received chain.
+  Fix: Parse every hop for time, IP and inconsistency.
+[HIGH] mail-collection-3: Attachments not hashed
+  Unhashed attachments cannot be matched to later findings.
+  Fix: Hash attachments at collection and verify before analysis.
+[HIGH] mail-collection-3: Message-ID not traced
+  Message-ID links copies across mailboxes and logs.
+  Fix: Trace Message-ID through gateway and mailbox logs.
+[HIGH] mail-collection-3: Received chain not analysed
+  Forged hops hide in an unread Received chain.
+  Fix: Parse every hop for time, IP and inconsistency.
+[MEDIUM] mail-collection-1: Export method not recorded
+  Unrecorded exports cannot be defended as complete.
+  Fix: Record tool, query and custodian for every export.
+[MEDIUM] mail-collection-1: Timezone basis not documented
+  Header times misread by hours break the timeline.
+  Fix: Document UTC basis and each hop offset.
+[MEDIUM] mail-collection-2: Export method not recorded
+  Unrecorded exports cannot be defended as complete.
+  Fix: Record tool, query and custodian for every export.
+[MEDIUM] mail-collection-2: Timezone basis not documented
+  Header times misread by hours break the timeline.
+  Fix: Document UTC basis and each hop offset.
+[MEDIUM] mail-collection-3: Export method not recorded
+  Unrecorded exports cannot be defended as complete.
+  Fix: Record tool, query and custodian for every export.
+[MEDIUM] mail-collection-3: Timezone basis not documented
+  Header times misread by hours break the timeline.
+  Fix: Document UTC basis and each hop offset.
+[LOW] mail-collection-1: Analyst notes not signed
+  Unsigned notes weaken the examination record.
+  Fix: Sign and date contemporaneous analyst notes.
+[LOW] mail-collection-2: Analyst notes not signed
+  Unsigned notes weaken the examination record.
+  Fix: Sign and date contemporaneous analyst notes.
+[LOW] mail-collection-3: Analyst notes not signed
+  Unsigned notes weaken the examination record.
+  Fix: Sign and date contemporaneous analyst notes.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.

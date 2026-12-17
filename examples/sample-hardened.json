@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "mail_collections": [
+    {
+      "id": "mail-collection-1",
+      "criticality": "critical",
+      "full_headers_preserved": true,
+      "auth_results_captured": true,
+      "received_chain_analysed": true,
+      "message_id_traced": true,
+      "attachments_hashed": true,
+      "timezone_basis_documented": true,
+      "mailbox_export_method_recorded": true,
+      "analyst_notes_signed": true
+    },
+    {
+      "id": "mail-collection-2",
+      "criticality": "high",
+      "full_headers_preserved": true,
+      "auth_results_captured": true,
+      "received_chain_analysed": true,
+      "message_id_traced": true,
+      "attachments_hashed": true,
+      "timezone_basis_documented": true,
+      "mailbox_export_method_recorded": true,
+      "analyst_notes_signed": true
+    },
+    {
+      "id": "mail-collection-3",
+      "criticality": "medium",
+      "full_headers_preserved": true,
+      "auth_results_captured": true,
+      "received_chain_analysed": true,
+      "message_id_traced": true,
+      "attachments_hashed": true,
+      "timezone_basis_documented": true,
+      "mailbox_export_method_recorded": true,
+      "analyst_notes_signed": true
+    }
+  ]
+}

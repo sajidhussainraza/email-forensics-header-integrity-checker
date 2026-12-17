@@ -1,0 +1,221 @@
+{
+  "tool": "email-forensics-header-integrity-checker",
+  "version": "1.0.0",
+  "title": "Email Forensics Header Integrity Checker",
+  "organization": "Example Organization",
+  "score": 0.0,
+  "grade": "F",
+  "verdict": "CRITICAL",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "mail-collection-1",
+      "score": 0.0,
+      "label": "critical"
+    },
+    {
+      "id": "mail-collection-2",
+      "score": 0.0,
+      "label": "high"
+    },
+    {
+      "id": "mail-collection-3",
+      "score": 0.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "mail-collection-1",
+      "id": "auth_results_captured",
+      "title": "Authentication results not captured",
+      "detail": "SPF, DKIM and DMARC verdicts prove spoofing or its absence.",
+      "fix": "Capture Authentication-Results at collection time."
+    },
+    {
+      "severity": "critical",
+      "subject": "mail-collection-1",
+      "id": "full_headers_preserved",
+      "title": "Full headers not preserved",
+      "detail": "Forwarded or printed mail destroys routing evidence.",
+      "fix": "Preserve original EML or MSG with complete headers."
+    },
+    {
+      "severity": "critical",
+      "subject": "mail-collection-2",
+      "id": "auth_results_captured",
+      "title": "Authentication results not captured",
+      "detail": "SPF, DKIM and DMARC verdicts prove spoofing or its absence.",
+      "fix": "Capture Authentication-Results at collection time."
+    },
+    {
+      "severity": "critical",
+      "subject": "mail-collection-2",
+      "id": "full_headers_preserved",
+      "title": "Full headers not preserved",
+      "detail": "Forwarded or printed mail destroys routing evidence.",
+      "fix": "Preserve original EML or MSG with complete headers."
+    },
+    {
+      "severity": "critical",
+      "subject": "mail-collection-3",
+      "id": "auth_results_captured",
+      "title": "Authentication results not captured",
+      "detail": "SPF, DKIM and DMARC verdicts prove spoofing or its absence.",
+      "fix": "Capture Authentication-Results at collection time."
+    },
+    {
+      "severity": "critical",
+      "subject": "mail-collection-3",
+      "id": "full_headers_preserved",
+      "title": "Full headers not preserved",
+      "detail": "Forwarded or printed mail destroys routing evidence.",
+      "fix": "Preserve original EML or MSG with complete headers."
+    },
+    {
+      "severity": "high",
+      "subject": "mail-collection-1",
+      "id": "attachments_hashed",
+      "title": "Attachments not hashed",
+      "detail": "Unhashed attachments cannot be matched to later findings.",
+      "fix": "Hash attachments at collection and verify before analysis."
+    },
+    {
+      "severity": "high",
+      "subject": "mail-collection-1",
+      "id": "message_id_traced",
+      "title": "Message-ID not traced",
+      "detail": "Message-ID links copies across mailboxes and logs.",
+      "fix": "Trace Message-ID through gateway and mailbox logs."
+    },
+    {
+      "severity": "high",
+      "subject": "mail-collection-1",
+      "id": "received_chain_analysed",
+      "title": "Received chain not analysed",
+      "detail": "Forged hops hide in an unread Received chain.",
+      "fix": "Parse every hop for time, IP and inconsistency."
+    },
+    {
+      "severity": "high",
+      "subject": "mail-collection-2",
+      "id": "attachments_hashed",
+      "title": "Attachments not hashed",
+      "detail": "Unhashed attachments cannot be matched to later findings.",
+      "fix": "Hash attachments at collection and verify before analysis."
+    },
+    {
+      "severity": "high",
+      "subject": "mail-collection-2",
+      "id": "message_id_traced",
+      "title": "Message-ID not traced",
+      "detail": "Message-ID links copies across mailboxes and logs.",
+      "fix": "Trace Message-ID through gateway and mailbox logs."
+    },
+    {
+      "severity": "high",
+      "subject": "mail-collection-2",
+      "id": "received_chain_analysed",
+      "title": "Received chain not analysed",
+      "detail": "Forged hops hide in an unread Received chain.",
+      "fix": "Parse every hop for time, IP and inconsistency."
+    },
+    {
+      "severity": "high",
+      "subject": "mail-collection-3",
+      "id": "attachments_hashed",
+      "title": "Attachments not hashed",
+      "detail": "Unhashed attachments cannot be matched to later findings.",
+      "fix": "Hash attachments at collection and verify before analysis."
+    },
+    {
+      "severity": "high",
+      "subject": "mail-collection-3",
+      "id": "message_id_traced",
+      "title": "Message-ID not traced",
+      "detail": "Message-ID links copies across mailboxes and logs.",
+      "fix": "Trace Message-ID through gateway and mailbox logs."
+    },
+    {
+      "severity": "high",
+      "subject": "mail-collection-3",
+      "id": "received_chain_analysed",
+      "title": "Received chain not analysed",
+      "detail": "Forged hops hide in an unread Received chain.",
+      "fix": "Parse every hop for time, IP and inconsistency."
+    },
+    {
+      "severity": "medium",
+      "subject": "mail-collection-1",
+      "id": "mailbox_export_method_recorded",
+      "title": "Export method not recorded",
+      "detail": "Unrecorded exports cannot be defended as complete.",
+      "fix": "Record tool, query and custodian for every export."
+    },
+    {
+      "severity": "medium",
+      "subject": "mail-collection-1",
+      "id": "timezone_basis_documented",
+      "title": "Timezone basis not documented",
+      "detail": "Header times misread by hours break the timeline.",
+      "fix": "Document UTC basis and each hop offset."
+    },
+    {
+      "severity": "medium",
+      "subject": "mail-collection-2",
+      "id": "mailbox_export_method_recorded",
+      "title": "Export method not recorded",
+      "detail": "Unrecorded exports cannot be defended as complete.",
+      "fix": "Record tool, query and custodian for every export."
+    },
+    {
+      "severity": "medium",
+      "subject": "mail-collection-2",
+      "id": "timezone_basis_documented",
+      "title": "Timezone basis not documented",
+      "detail": "Header times misread by hours break the timeline.",
+      "fix": "Document UTC basis and each hop offset."
+    },
+    {
+      "severity": "medium",
+      "subject": "mail-collection-3",
+      "id": "mailbox_export_method_recorded",
+      "title": "Export method not recorded",
+      "detail": "Unrecorded exports cannot be defended as complete.",
+      "fix": "Record tool, query and custodian for every export."
+    },
+    {
+      "severity": "medium",
+      "subject": "mail-collection-3",
+      "id": "timezone_basis_documented",
+      "title": "Timezone basis not documented",
+      "detail": "Header times misread by hours break the timeline.",
+      "fix": "Document UTC basis and each hop offset."
+    },
+    {
+      "severity": "low",
+      "subject": "mail-collection-1",
+      "id": "analyst_notes_signed",
+      "title": "Analyst notes not signed",
+      "detail": "Unsigned notes weaken the examination record.",
+      "fix": "Sign and date contemporaneous analyst notes."
+    },
+    {
+      "severity": "low",
+      "subject": "mail-collection-2",
+      "id": "analyst_notes_signed",
+      "title": "Analyst notes not signed",
+      "detail": "Unsigned notes weaken the examination record.",
+      "fix": "Sign and date contemporaneous analyst notes."
+    },
+    {
+      "severity": "low",
+      "subject": "mail-collection-3",
+      "id": "analyst_notes_signed",
+      "title": "Analyst notes not signed",
+      "detail": "Unsigned notes weaken the examination record.",
+      "fix": "Sign and date contemporaneous analyst notes."
+    }
+  ]
+}
